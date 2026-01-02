@@ -1,10 +1,10 @@
 # LevityCheck
 
-LevityCheck is a small Python CLI that inspects the local Antigravity language server process and prints your current plan and model quota information. It works only on Debian and Kali Linux.
+LevityCheck is a small Python script that inspects the local Antigravity language server process and prints your current plan and model quota information. It works only on Debian.
 
 ## Requirements
 
-- Debian or Kali Linux
+- Debian
 - Python 3
 - A running Antigravity language server (so the process is visible)
 - `pgrep` and either `ss` or `lsof`
